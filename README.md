@@ -74,4 +74,4 @@ The operational scoring tool is at [imjuneai/x-algorithm-engine](https://github.
 
 ---
 
-Built by [June](https://x.com/imjuneai) for ReconLayer.
+Built by [June](https://x.com/imjuneai) 
